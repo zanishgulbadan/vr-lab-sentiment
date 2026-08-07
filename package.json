@@ -1,0 +1,15 @@
+{
+  "name": "vr-lab-sentiment",
+  "version": "1.0.0",
+  "description": "Classifies VR lab user reviews as Positive, Neutral, or Negative with a 0-100 sentiment score using OpenAI.",
+  "type": "module",
+  "main": "classify.js",
+  "scripts": {
+    "classify": "node classify.js",
+    "batch": "node batch-example.js"
+  },
+  "dependencies": {
+    "openai": "^4.68.0",
+    "dotenv": "^16.4.5"
+  }
+}
